@@ -1,0 +1,6 @@
+{
+  "name": "RESQAI",
+  "description": "Agentic Disaster Intelligence & Autonomous Rescue Coordination Platform powered by specialised AI agents and ISRO NavIC geospatial intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
